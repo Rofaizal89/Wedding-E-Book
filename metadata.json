@@ -1,0 +1,5 @@
+{
+  "name": "PDF Flip-Book Reader",
+  "description": "An interactive web application to view PDF files as a realistic flip-book. Features include responsive dual/single page layouts, page-flip animations, various navigation controls, and state persistence using localStorage.",
+  "requestFramePermissions": []
+}
